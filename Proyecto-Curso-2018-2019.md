@@ -1,15 +1,20 @@
 # 1 Introducción
+
 ## 1.1. Objetivos generales
+
 El objetivo general del proyecto es que el equipo ponga en práctica y observe cómo
 se ponen en funcionamiento en un proyecto real todos los conceptos teórico-prácticos
 que se vean en la asignatura y profundice en ellos todo lo que su motivación lo lleve.
+
 Este es un proyecto en el que, para llevarlo a cabo de manera satisfactoria, será muy
 útil tener buenas dosis de entusiasmo e interés en la temática del proyecto. En este
 sentido, se da un amplio margen de libertad para elegir la temática, el proyecto, las
 herramientas, la tecnología,... por lo tanto, ¡elige lo que más te guste!.
+
 De los entregables se espera tengan un acabado profesional. La puntualidad, rigor y
 seriedad en las entregas serán valores irrenunciables sin los que no podrá llevarse el
 trabajo adelante.
+
 ## 1.2. Tareas para la realización
 De manera general las tareas para la realización del trabajo serán los siguientes:
 Conformar e inscribir el equipo (ver Sección 2).
