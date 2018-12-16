@@ -23,7 +23,7 @@
 ### 1.- Uso de GitHub
 Nos reunimos todos los miembros de Decide-IO y por concenso general se decidió la estructura general del repositorio de GitHub así como las ramas para cada módulo y la forma de subir contenido al git.
 
-2.- Gestión de incidencias
+### 2.- Gestión de incidencias
 Se acordó por consenso el uso de plantilla para las ISSUES para una mejor gestión de las mismas.
 
 ## Ruegos y Preguntas
