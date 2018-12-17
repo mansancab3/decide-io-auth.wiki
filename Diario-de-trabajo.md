@@ -1,32 +1,46 @@
+## Este documento incluye el diario de trabajo, donde se irán añadiendo las reuniones, tareas mas importantes etc que se vayan realizando a lo largo del desarrollo del proyecto.
 
+* [19/11/2018]  El acta de reunión se guardará en la wiki de nuestro equipo. Reunión de los miembros de Decide-IÓ donde se trata temas como:
+  
+  * Cuál será la estructura del proyecto de Decide-IÓ.
+  * Como se gestionarán las incidencias.
 
-### En esta pagina se irá añadiendo el diario del grupo, con los acontecimientos mas importantes que vayan ocurriendo durante el desarrollo del proyecto.
+* [20/11/2018] Entre todo los miembros del equipo hemos decidido comos será el proceso de gestión del código fuente.
 
-*  [17-11-2018] Se ha seleccionado por parte del equipo de trabajo cuales serán las modificaciones que se le van a aplicar al sistema. En principio las primeras modificaciones serán las siguientes:
-    ``  1.   Panel de control de control general, con información en tiempo real, por sexo, por IP, por región, etc. Esto estará relacionado con el subsistema de censo.
-      2. Edición del voto por parte de los votantes.
-      3. Realización de backups de votaciones.
-      4. Definir despliegue con docker para desarrollo y producción
+* [21/11/2018] Entre todo los miembros del equipo hemos qué redes sociales utilizaremos para loguearnos en el sistema:
+  * De momento elegimos Facebook como método de para loguearse en el sistema.
 
-*     [23-11-2018] Se ha decidido como será el proceso de gestión del código fuente, tanto a nivel interno del equipo de trabajo,como a nivel general del sub-grupo Decide-Ganímedes. La documentación de como se llevará a cabo dicho proceso se encuentra en la wiki de nuestro proyecto.
+* [23/11/2018] Reunión interna de nuestro equipo de trabajo. En dicha reunión se han tratado los siguientes temas:
+  * Puesta a punto de los equipos de todos los miembros del equipo.
+  * Establecer un procedimiento para el uso de GitHub.
+  * Se planifica la defensa del Milestone 1 del martes 27 de noviembre.
 
-    [24-11-2018] Reunión interna del equipo de trabajo. En dicha reunión se han tratado los siguientes temas:
-        Se han aceptado las propuestas de cambio sobre el sistema que se había hablado con anterioridad. Ademas se ha dejado claro que será posible introducir nuevas propuestas de cambio.
-        Se ha planificado la defensa del Milestone 1 que tendrá lugar el martes 27 de noviembre
+* [27/11/2018] El equipo de trabajo asiste a la revisión del Milestone 1.
 
-    [27-11-2018] El equipo de trabajo ha asistido a la revisión del Milestone 1
-        El profesor ha validado la documentación que se dispone en la wiki del equipo de trabajo para la gestión de la configuración.
-        El profesor ha validado las modificaciones que se han propuesto sobre el sistema, pero no ve clara la edición de votos en el sistema. También ha comentado que es posible que necesitemos implementar mas funcionalidad para que podamos alcanzar los requerido en la asignatura.
+  * El profesor nos ha comentado que deberíamos elegir otros métodos de logueo además de Facebook, ya que se queda corto solo utilizar Facebook para alcalzar los objetivos de la asignatura .
+  * El profesor nos indica que especifiquemos bien como será la gestión del código.
+  * El profesor nos recomienda que creemos una guia para hacer commit.
 
-    [08-12-2018] Se ha creado un entorno de desarrollo con Docker para el equipo de trabajo
+* [29/11/2018] Entre todo los miembros del equipo hemos decidido elegir otras redes sociales para loguearnos en el sistema:
+  * Alejandro Romero se le asigna la integración con Facebook.
+  * Manuel Lora se le asigna extender el campo de user y hacer login con formulario.
+  * Manuel Satos se le asigna la integración con GitHub.
+  * Juan Miguel se le asigna la integración con Instagram.
+  * Sergio Trigueros se le asigna la integración con Twitter.
 
-    [10-12-2018] Se ha propuesto una nueva funcionalidad: Envio de notificación cuando se ha almacenado el voto. Se ha pensado en dos alternativa:
-        Enviar la notificación por correo electrónico. Para esta opción habría que comprobar que se almacena el email del usuario.
-        Enviar la notificación a través del panel de django.
+* [04/12/2018] Se sube la guía de como subir cambios y qué pasos a seguir cuando se sube un cambio
 
-    [13-12-2018] Se ha validado el entorno de desarrollo creado con Docker para el equipo de trabajo
+* [07/12/2018] Se sube la guía de como usar GitHub y la plantilla de commit.
 
-    [16-12-2018] Se ha empezado a trabajar en la funcionalidad de enviar una notificación cuando se ha almacenado el voto.
+* [10/12/2018] Reunión interna de nuestro equipo de trabajo. En dicha reunión se han tratado los siguientes temas:
+  * Corrección fallos Milestone 1.
+  * Análisis de issues.
+  * Reparto de tareas.
+  * Se planifica la defensa del Milestone 2 del lunes 17 de diciembre.
 
-    [16-12-2018] Se ha propuesto una nueva funcionalidad para compartir por tus redes sociales que se ha participado en una votación.
+* [17/12/2018] Se hacen las siguientes tareas:
+  * Se despliega el proyecto en Heroku
+  * Ejecutar las pruebas con Travis
+  * Despliegue del proyecto en Docker
+
 
