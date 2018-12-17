@@ -15,3 +15,6 @@
 * [Repositorio de código](https://github.com/mansancab3/decide-io-auth/tree/master)
 * [Sistema Desplegado]()
 * [Reparto de tareas](https://trello.com/b/Jn8ZoPsF/decideio-auth)
+* [Diario de trabajo](https://github.com/mansancab3/decide-io-auth/wiki/Diario-de-trabajo)
+* [Proyeco curso 2018/19](https://github.com/mansancab3/decide-io-auth/wiki/Proyecto-Curso-2018-2019)
+
