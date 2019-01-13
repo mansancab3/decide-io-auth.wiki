@@ -31,18 +31,23 @@ Cada vez que se haga un commint a la rama master, el sistema de construcción e 
 
 
 ### Gestión de liberaciones, despliegue y entregas
-se explicarán los procesos, técnicas y herramientas para la gestión de las liberaciones, despliegue y entregas del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto:
+Hemos acordado entre todos los miembros del equipo de autenticación de decide-io que la liberación de los proyetos , coincidiendo con la fecha límite del proyecto establecida por el profesorado
 
-* Proceso definido para las liberaciones
-* Proceso definido para el despliegue
-* Proceso definido para las entregas
-* Política de nombrado e identificación de los entregables.
+* Proceso definido para las liberaciones:
+  Hemos acordado entre todos los miembros del equipo de autenticación de decide-io que la liberación de los 
+  proyetos , coincidiendo con la fecha límite del proyecto establecida por el profesorado.
+
+* Proceso definido para el despliegue:
+  Para este proceso utilizaremos la herramienta Heroku.
+
+* Proceso definido para las entregas:
+  Para hacer la entrega se hará uso del repositorio GitHub, la fecha para la entrega es el día 13/01/2019.
+
+* Política de nombrado e identificación de los entregables:
+  El nombre del proyecto es decide-io-authenticacion-Me, siendo M3 el número de milestone.
 
 ### Mapa de herramientas
-se dará un esquema de cómo se conectan las herramientas que se usan en el proyecto, qué relaciones tienen o qué relaciones propondría añadir. No olvide explicar bien el mapa de herramientas. Se trata del mapa de herramientas de gestión de la configuración. El mapa de herramientas que se usen para el desarrollo (como bases de datos u otros) no es necesario que aparezca aquí.
 
 ### Ejercicio de propuesta de cambio
-se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto.
 
 ### Conclusiones y trabajo futuro
-se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
