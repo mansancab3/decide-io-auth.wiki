@@ -44,7 +44,7 @@ Hemos acordado entre todos los miembros del equipo de autenticación de decide-i
   Para hacer la entrega se hará uso del repositorio GitHub, la fecha para la entrega es el día 13/01/2019.
 
 * Política de nombrado e identificación de los entregables:
-  El nombre del proyecto es decide-io-authenticacion-Me, siendo M3 el número de milestone.
+  El nombre del proyecto es decide-io-auth-M3, siendo M3 el número de milestone.
 
 ### Mapa de herramientas
 
