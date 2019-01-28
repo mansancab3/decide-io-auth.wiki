@@ -2,9 +2,13 @@
 Durante este proyecto se mejorará la aplicación web Decide que es una plataforma de votos electrónica basado en Django, que es un framework de Python de alto nivel que fomenta el desarrollo rápido y el diseño limpio y pragmático. Es gratis y de código abierto. Dentro de la aplicación nuestro grupo se centrará en la parte de Autenticación para ello implementaremos mejoras para que el usuario se puede autentificar de forma más sencilla.
 
 ### Introducción y contexto
-Como anteriormente hemos dicho en el punto de resumen, el objetivo del proyecto será hacer mas facil la auteificacion de la usuarios, para ello implementaremos la autenticación mediante algunas redes sociales y mediante un formulario que los usuarios podrán rellenar fácilmente (anteriormente solo se podría crear nuevos usuarios si el admin los creaba)
+Como anteriormente hemos dicho en el punto de resumen, el objetivo del proyecto será hacer mas facil la auteificacion de la usuarios, para ello implementaremos la autenticación mediante algunas redes sociales como son Google y Facebook, además se agregará un formulario el cual los usuarios podrán rellenar fácilmente (anteriormente solo se podría crear nuevos usuarios si el admin los creaba)
 
 ### Descripción del sistema
+
+El objetivo del proyecto Decide es implementar una plataforma de voto electrónico seguro, que cumpla una serie de garantías básicas, como la anonimicidad y el secreto del voto. Este proyecto está estructurado de forma modular basado en subsistemas (módulos). 
+Los subsistemas son Almacenamiento, Cabina, Votación, Visualización, Censo, Mixnet y Autenticación, siendo este último módulo donde nuestro equipo desarrolle el trabajo.
+## dcdcfcf
 El sistema desarrollado permitirá a cualquier usuario registrarse con algunas de sus redes sociales favoritas o mediante un formulario de forma sencilla. Una vez registrado el usuario contará con varios campos rellenos, los cuales serán utilizados por el grupo de visualización para mostrar los datos de acuerdo a unos filtros (Ej: Votaciones en función de la edad)
 
 #### Tipo de licencia
