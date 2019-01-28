@@ -1,5 +1,5 @@
 ### 1. Resumen
-Durante este proyecto se mejorará la aplicación web Decide que es una plataforma de votos electrónica basado en **Django**, que es un framework de Python de alto nivel que fomenta el desarrollo rápido y el diseño limpio y pragmático. Es gratis y de código abierto. Dentro de la aplicación nuestro grupo se centrará en la parte de **Autenticación **para ello implementaremos mejoras para que el usuario se puede autentificar de forma más sencilla.
+Durante este proyecto se mejorará la aplicación web Decide que es una plataforma de votos electrónica basado en **Django**, que es un framework de Python de alto nivel que fomenta el desarrollo rápido y el diseño limpio y pragmático. Es gratis y de código abierto. Dentro de la aplicación nuestro grupo se centrará en la parte de **Autenticación** para ello implementaremos mejoras para que el usuario se puede autentificar de forma más sencilla.
 
 ### 2. Introducción y contexto
 Como anteriormente hemos dicho en el punto de resumen, el objetivo del proyecto será hacer mas facil la auteificacion de la usuarios, para ello implementaremos la autenticación mediante algunas redes sociales como son Google y Facebook, además se agregará un formulario el cual los usuarios podrán rellenar fácilmente (anteriormente solo se podría crear nuevos usuarios si el admin los creaba)
