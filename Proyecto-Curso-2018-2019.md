@@ -15,18 +15,22 @@ A continuación se describen en qué consiste cada uno de los módulos:
 * Cabina:se encarga de desarrollar una abina de votación en la que cada votante deja su voto.
 * Voting: este es el módulo donde se desarrollan las votaciones.
 * Visualizer: este es el modulo encargado de darle un aspecto visual a los datos.
-Census: encargado de guardar a los votantes que han participado en alguna votación.
-Mixnet: este es el módulo encargado de  que cada voto sea anónimo por lo que cada voto se encripta con una clave. 
-Autenticación: encargado de autenticación de los votantes.
+* Census: encargado de guardar a los votantes que han participado en alguna votación.
+* Mixnet: este es el módulo encargado de  que cada voto sea anónimo por lo que cada voto se encripta con una clave. 
+* Autenticación: encargado de autenticación de los votantes.
 
 El sistema desarrollado permitirá a cualquier usuario registrarse con algunas de sus redes sociales favoritas o mediante un formulario de forma sencilla. Una vez registrado el usuario contará con varios campos rellenos, los cuales serán utilizados por el grupo de visualización para mostrar los datos de acuerdo a unos filtros (Ej: Votaciones en función de la edad)
 
-#### Tipo de licencia
+### Tipo de licencia
 El proyecto realizado cuenta con licencia licencia copyleft (GPLv3) ya que se pretende que el código se pueda modificar,copiar y distribuir pero que todo código que surja fruto de éste también sea accesible por cualquier persona, lo que hará que el código sea cada vez mejor.
 
 ### Planificación del proyecto
+Los miembros del grupo son que se encargaran del subsistema de autentificacón dentro del proyecto Decide-Ío son:
+* Lora Navarro, Mnauel
 Para el reparto de tareas se ha visto en grupo todas aquellas funcionalidades que puedan ser interesantes incluir, y en base a estas se han hecho un reparto. Este reparto se puede ver tanto en el [diario de trabajo](https://github.com/mansancab3/decide-io-auth/wiki/Diario-de-trabajo) como en el siguiente Trello:
 https://trello.com/b/Jn8ZoPsF/decideio-auth
+
+
 
 ### Entorno de desarrollo
 Para el desarrollo de la aplicación se ha utilizado [Visual studio code](https://code.visualstudio.com/) en su version 1.30 usando para ello sistema operativo Linux, ya sea de forma nativa o en maquina virtual.
