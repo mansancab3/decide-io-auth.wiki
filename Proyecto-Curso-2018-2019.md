@@ -4,7 +4,7 @@ Durante este proyecto se mejorará la aplicación web Decide que es una platafor
 ### 2. Introducción y contexto
 Como anteriormente hemos dicho en el punto de resumen, el objetivo del proyecto será hacer mas facil la auteificacion de la usuarios, para ello implementaremos la autenticación mediante algunas redes sociales como son Google y Facebook, además se agregará un formulario el cual los usuarios podrán rellenar fácilmente (anteriormente solo se podría crear nuevos usuarios si el admin los creaba)
 
-### Descripción del sistema
+### 3. Descripción del sistema
 
 El objetivo del proyecto Decide es implementar una plataforma de voto electrónico seguro, que cumpla una serie de garantías básicas, como la anonimicidad y el secreto del voto. Este proyecto está estructurado de forma modular basado en subsistemas (módulos). 
 Los subsistemas son Almacenamiento, Cabina, Votación, Visualización, Censo, Mixnet y Autenticación, siendo este último módulo donde nuestro equipo desarrolle el trabajo.
@@ -21,10 +21,10 @@ A continuación se describen en qué consiste cada uno de los módulos:
 
 El sistema desarrollado permitirá a cualquier usuario registrarse con algunas de sus redes sociales favoritas o mediante un formulario de forma sencilla. Una vez registrado el usuario contará con varios campos rellenos, los cuales serán utilizados por el grupo de visualización para mostrar los datos de acuerdo a unos filtros (Ej: Votaciones en función de la edad)
 
-### Tipo de licencia
+### 4. Tipo de licencia
 El proyecto realizado cuenta con licencia licencia copyleft (GPLv3) ya que se pretende que el código se pueda modificar,copiar y distribuir pero que todo código que surja fruto de éste también sea accesible por cualquier persona, lo que hará que el código sea cada vez mejor.
 
-### Planificación del proyecto
+### 5. Planificación del proyecto
 Los miembros del grupo son que se encargaran del subsistema de autentificacón dentro del proyecto Decide-Ío son:
 * Cabezas Santos, Manuel
 * Lora Navarro, Manuel
@@ -39,23 +39,23 @@ Para ver el trabajo mas detallado de cada uno de los miembros del equipo se pued
 
 En la asignatura se exponen 4 fechas de entrega a las que llamaremos Misletone 1, Misletone 2, Misletone 3 y Misletone 4. 
 
-### Entorno de desarrollo
+### 6. Entorno de desarrollo
 Para el desarrollo de la aplicación se ha utilizado [Visual studio code](https://code.visualstudio.com/) en su version 1.30 usando para ello sistema operativo Linux, ya sea de forma nativa o en maquina virtual.
 A la hora de configurar Visual studio code se ha seeguido este [manual](https://geekytheory.com/configurar-visual-studio-code-programar-python) y para configurar el proyecto [éste](https://github.com/mansancab3/decide-io-auth#configurar-y-ejecutar-el-proyecto)
 
-## Gestión del cambio, incidencias y depuración
+## 7. Gestión del cambio, incidencias y depuración
 Todas las incidencias, cambios y depuración se gestionarán de igual ya sea interna o externa, pero todas ellas deben tener la siguiente [estructura](https://github.com/mansancab3/decide-io-auth/blob/master/guia_incidencias.md). Además se crearán dos plantillas de las incidencias más comunes, una para [bugs](https://github.com/mansancab3/decide-io-auth/blob/master/.github/ISSUE_TEMPLATE/bug_report.md) y [otra](https://github.com/mansancab3/decide-io-auth/blob/master/.github/ISSUE_TEMPLATE/feature_request.md) para sugerir mejoras.
 Un ejemplo de gestión de incidencias podría ser la [issue 1](https://github.com/mansancab3/decide-io-auth/issues/1)
 
-### Gestión del código fuente
+### 8. Gestión del código fuente
 Cada uno de los miembros de los diferentes subgrupos desarrollaran su código, cuando unos de estos consideren que su codigo funciona correctamentes subirá mediante un comint sus cambios a su rama y solicitará mediante un pull request al admin de grupo (Manuel Santos) que lo suba a la rama developing, y si éste observa que el código funciona correctamente y se adapta a lo que realmente se quería se subirá a la rama master y de ésta se subirá al repositorio Decide-IÓ permitiéndose en ese momento la interacción con otros subgrupos.
 Los commits anteriormente mencionados deben tener la siguiente [forma](https://github.com/mansancab3/decide-io-auth/blob/master/.commit_template)
 
-### Gestión de la construcción e integración continua
+### 9. Gestión de la construcción e integración continua
 Cada vez que se haga un commint a la rama máster, el sistema de construcción e integracción continua construirá el proyecto en remoto y realizará los tests a cada uno de los módulos que constituyen el proyecto. Únicamente se subirá el código si este se puede construir y pasa los test. El sistema de construcción e integración continua será [Travis](https://travis-ci.com/), para la configuración del mismo se ha utilizado este [manual](https://1984.lsi.us.es/wiki-egc/index.php/Travis_CI_para_integraci%C3%B3n_continua)
 
 
-###  Gestión de liberaciones, despliegue y entregas
+###  10. Gestión de liberaciones, despliegue y entregas
 Hemos acordado entre todos los miembros del equipo de autenticación de decide-io que la liberación de los proyectos , coincidiendo con la fecha límite del proyecto establecida por el profesorado
 
 * Proceso definido para las liberaciones:
@@ -71,7 +71,7 @@ Hemos acordado entre todos los miembros del equipo de autenticación de decide-i
 * Política de nombrado e identificación de los entregables:
   El nombre del proyecto es decide-io-auth-M3, siendo M3 el número de milestone.
 
-### Mapa de herramientas
+### 11. Mapa de herramientas
 
 Las herramientas utilizadas usadas para  la gestión, pruebas y despliegue han sido la gestión de la configuración han sido Visual Studio, GitHub, Travis CI, y Heroku.
 
@@ -84,12 +84,7 @@ Las herramientas utilizadas usadas para  la gestión, pruebas y despliegue han s
 * **Heroku** es una plataforma como servicio de computación en la Nube que soporta distintos lenguajes de programación. En nuestro equipo, esta herramienta será utilizada para desplegar el proyecto, de manera automática cuando se ejecuten los test en Travis CI y estos funciones correctamente la aplicación será desplegada en la nube.
 
 
-### Ejercicio de propuesta de cambio
-
-
-
-
-### Conclusiones y trabajo futuro
+### 13. Conclusiones y trabajo futuro
 Las conclusiones a las que hemos llegado los miembros del grupo se pueden resumir en:
 
 Ninguno de los integrantes había trabajado en un proyecto con Django, por lo que se ha requerido un gran esfuerzo en aprender el funcionamiento del sistema y poder desarrollar los cambios sobre el mismo. 
