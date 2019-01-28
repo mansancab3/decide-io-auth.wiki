@@ -43,7 +43,7 @@ En la asignatura se exponen 4 fechas de entrega a las que llamaremos Misletone 1
 Para el desarrollo de la aplicación se ha utilizado [Visual studio code](https://code.visualstudio.com/) en su version 1.30 usando para ello sistema operativo Linux, ya sea de forma nativa o en maquina virtual.
 A la hora de configurar Visual studio code se ha seeguido este [manual](https://geekytheory.com/configurar-visual-studio-code-programar-python) y para configurar el proyecto [éste](https://github.com/mansancab3/decide-io-auth#configurar-y-ejecutar-el-proyecto)
 
-## 7. Gestión del cambio, incidencias y depuración
+### 7. Gestión del cambio, incidencias y depuración
 Todas las incidencias, cambios y depuración se gestionarán de igual ya sea interna o externa, pero todas ellas deben tener la siguiente [estructura](https://github.com/mansancab3/decide-io-auth/blob/master/guia_incidencias.md). Además se crearán dos plantillas de las incidencias más comunes, una para [bugs](https://github.com/mansancab3/decide-io-auth/blob/master/.github/ISSUE_TEMPLATE/bug_report.md) y [otra](https://github.com/mansancab3/decide-io-auth/blob/master/.github/ISSUE_TEMPLATE/feature_request.md) para sugerir mejoras.
 Un ejemplo de gestión de incidencias podría ser la [issue 1](https://github.com/mansancab3/decide-io-auth/issues/1)
 
@@ -84,7 +84,7 @@ Las herramientas utilizadas usadas para  la gestión, pruebas y despliegue han s
 * **Heroku** es una plataforma como servicio de computación en la Nube que soporta distintos lenguajes de programación. En nuestro equipo, esta herramienta será utilizada para desplegar el proyecto, de manera automática cuando se ejecuten los test en Travis CI y estos funciones correctamente la aplicación será desplegada en la nube.
 
 
-### 13. Conclusiones y trabajo futuro
+### 12. Conclusiones y trabajo futuro
 Las conclusiones a las que hemos llegado los miembros del grupo se pueden resumir en:
 
 Ninguno de los integrantes había trabajado en un proyecto con Django, por lo que se ha requerido un gran esfuerzo en aprender el funcionamiento del sistema y poder desarrollar los cambios sobre el mismo. 
