@@ -44,3 +44,39 @@
   * Despliegue del proyecto en Docker
 
 
+* [12/01/2019] Se hacen las siguientes tareas:
+  * Se trabaja sobre una primera versión del login con Google.
+
+
+* [21/01/2019] Se hacen las siguientes tareas:
+  * Manuel Lora trabaja sobre la issue #4 haciendo un gran avance sobre la misma.
+
+* [23/01/2019] Se hacen las siguientes tareas:
+  * Se soluciona la redirección  que tenía un usuario al hacer login con Facebook y con Google.
+  * Actualizar la Api key de Facebook.
+
+* [25/01/2019] Se hacen las siguientes tareas:
+  * Se trabaja sobre la apariencia de la aplicación añadiendo Bootstrap y CSS3.
+
+* [26/01/2019] Se hacen las siguientes tareas:
+  * Cada uno de los miembros realiza los test sobre su trabajo realizado.
+
+* [27/01/2019] Se hacen las siguientes tareas:
+  * Se realiza la integración continua con Travis CI.
+
+* [28/01/2019] Se hacen las siguientes tareas:
+  * Se realiza el despliegue en la nube con la herramienta Heroku (por Alejandro y Juan Miguel)
+
+* [29/01/2019] Se hacen las siguientes tareas:
+  * Los miembros del equipo se reúnen para sacar conclusiones y preparar la defensa del M4. Acta de reunión del día 29/01/2019
+
+* [30/01/2019] Se hacen las siguientes tareas:
+  * Tras una revisión de las tareas realizadas se da por concluido el proyecto.
+
+
+
+ 
+
+
+
+
