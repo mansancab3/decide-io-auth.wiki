@@ -81,9 +81,23 @@ Las herramientas utilizadas usadas para  la gestión, pruebas y despliegue han s
 
 * **Travis CI** es un servicio de integración continua distribuido y alojado que se utiliza para crear y probar proyectos de software alojados en GitHub. En nuestro equipo se ha utilizado esta herramienta para ejecutar los test de prueba desarrollados, de manera que cada vez que se hace un  commit a GitHub, automaticamente Travis CI ejecuta los test comprobando su funcionalismo.
 
-* **Heroku **es una plataforma como servicio de computación en la Nube que soporta distintos lenguajes de programación. En nuestro equipo, esta herramienta será utilizada para desplegar el proyecto, de manera automática cuando se ejecuten los test en Travis CI y estos funciones correctamente la aplicación será desplegada en la nube.
+* **Heroku** es una plataforma como servicio de computación en la Nube que soporta distintos lenguajes de programación. En nuestro equipo, esta herramienta será utilizada para desplegar el proyecto, de manera automática cuando se ejecuten los test en Travis CI y estos funciones correctamente la aplicación será desplegada en la nube.
 
 
 ### Ejercicio de propuesta de cambio
 
+
+
+
 ### Conclusiones y trabajo futuro
+Las conclusiones a las que hemos llegado los miembros del grupo se pueden resumir en:
+
+Ninguno de los integrantes había trabajado en un proyecto con Django, por lo que se ha requerido un gran esfuerzo en aprender el funcionamiento del sistema y poder desarrollar los cambios sobre el mismo. 
+
+Gracias a que ninguno de nosotros habíamos trabajado sobre un proyecto Django, hemos aprendido a trabajar de manera mas autónoma y eficiente, investigando y tomando nuestras propias decisiones, algo en lo que un futuro no muy lejano necesitaremos.
+
+Unas de las ventajas con las que hemos contado ha sido que los integrantes del grupo ya habíamos trabajado conjuntamente en otros proyectos y/o asignaturas anteriormente, algo que nos ha venido muy bien a la hora de comunicarnos entre nosotros fácilmente.
+
+Como trabajo futuro se propone la incorporación de nuevas redes sociales como son Instagram y/o Twitter.
+
+Por otra parte sería interesante añadir a GitHub como un nuevo método de autenticación, ya que se trata de una herramienta muy utilizada en la actualidad y que cuenta con un perfil profesional dentro del sector.  
