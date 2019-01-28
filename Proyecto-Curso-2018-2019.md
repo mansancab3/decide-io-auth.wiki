@@ -11,7 +11,7 @@ Los subsistemas son Almacenamiento, Cabina, Votación, Visualización, Censo, Mi
 
 A continuación se describen en qué consiste cada uno de los módulos:
 
-Almacenamiento: es el encargado de almacenar todos los datos en el sistema, como son los usuarios o los votos.
+Almacenamiento: es el encargado de almacenar todos los datos en el sistema, como son los usuarios o los votos.``
 Cabina:se encarga de desarrollar una abina de votación en la que cada votante deja su voto.
 Voting: este es el módulo donde se desarrollan las votaciones.
 Visualizer: este es el modulo encargado de darle un aspecto visual a los datos.
