@@ -8,7 +8,17 @@ Como anteriormente hemos dicho en el punto de resumen, el objetivo del proyecto 
 
 El objetivo del proyecto Decide es implementar una plataforma de voto electrónico seguro, que cumpla una serie de garantías básicas, como la anonimicidad y el secreto del voto. Este proyecto está estructurado de forma modular basado en subsistemas (módulos). 
 Los subsistemas son Almacenamiento, Cabina, Votación, Visualización, Censo, Mixnet y Autenticación, siendo este último módulo donde nuestro equipo desarrolle el trabajo.
-## dcdcfcf
+
+A continuación se describen en qué consiste cada uno de los módulos:
+
+Almacenamiento: es el encargado de almacenar todos los datos en el sistema, como son los usuarios o los votos.
+Cabina:se encarga de desarrollar una abina de votación en la que cada votante deja su voto.
+Voting: este es el módulo donde se desarrollan las votaciones.
+Visualizer: este es el modulo encargado de darle un aspecto visual a los datos.
+Census: encargado de guardar a los votantes que han participado en alguna votación.
+Mixnet: este es el módulo encargado de  que cada voto sea anónimo por lo que cada voto se encripta con una clave. 
+Autenticación: encargado de autenticación de los votantes.
+
 El sistema desarrollado permitirá a cualquier usuario registrarse con algunas de sus redes sociales favoritas o mediante un formulario de forma sencilla. Una vez registrado el usuario contará con varios campos rellenos, los cuales serán utilizados por el grupo de visualización para mostrar los datos de acuerdo a unos filtros (Ej: Votaciones en función de la edad)
 
 #### Tipo de licencia
