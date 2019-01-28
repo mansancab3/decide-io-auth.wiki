@@ -1,5 +1,5 @@
 ### Resumen
-Durante este proyecto se mejorará la aplicación web Decide que es una plataforma de votos electrónica basado en Django, que es un framework de Python de alto nivel que fomenta el desarrollo rápido y el diseño limpio y pragmático. Es gratis y de código abierto. Dentro de la aplicación nuestro grupo se centrará en la parte de Autenticación para ello implementaremos mejoras para que el usuario se puede autentificar de forma más sencilla.
+Durante este proyecto se mejorará la aplicación web Decide que es una plataforma de votos electrónica basado en **Django**, que es un framework de Python de alto nivel que fomenta el desarrollo rápido y el diseño limpio y pragmático. Es gratis y de código abierto. Dentro de la aplicación nuestro grupo se centrará en la parte de **Autenticación **para ello implementaremos mejoras para que el usuario se puede autentificar de forma más sencilla.
 
 ### Introducción y contexto
 Como anteriormente hemos dicho en el punto de resumen, el objetivo del proyecto será hacer mas facil la auteificacion de la usuarios, para ello implementaremos la autenticación mediante algunas redes sociales como son Google y Facebook, además se agregará un formulario el cual los usuarios podrán rellenar fácilmente (anteriormente solo se podría crear nuevos usuarios si el admin los creaba)
@@ -11,13 +11,13 @@ Los subsistemas son Almacenamiento, Cabina, Votación, Visualización, Censo, Mi
 
 A continuación se describen en qué consiste cada uno de los módulos:
 
-* Almacenamiento: es el encargado de almacenar todos los datos en el sistema, como son los usuarios o los votos.
-* Cabina:se encarga de desarrollar una abina de votación en la que cada votante deja su voto.
-* Voting: este es el módulo donde se desarrollan las votaciones.
-* Visualizer: este es el modulo encargado de darle un aspecto visual a los datos.
-* Census: encargado de guardar a los votantes que han participado en alguna votación.
-* Mixnet: este es el módulo encargado de  que cada voto sea anónimo por lo que cada voto se encripta con una clave. 
-* Autenticación: encargado de autenticación de los votantes.
+* **Almacenamiento**: es el encargado de almacenar todos los datos en el sistema, como son los usuarios o los votos.
+* **Cabina:se **encarga de desarrollar una abina de votación en la que cada votante deja su voto.
+* **Voting**: este es el módulo donde se desarrollan las votaciones.
+* **Visualizer**: este es el modulo encargado de darle un aspecto visual a los datos.
+* **Census**: encargado de guardar a los votantes que han participado en alguna votación.
+* **Mixnet**: este es el módulo encargado de  que cada voto sea anónimo por lo que cada voto se encripta con una clave. 
+* **Autenticación**: encargado de autenticación de los votantes.
 
 El sistema desarrollado permitirá a cualquier usuario registrarse con algunas de sus redes sociales favoritas o mediante un formulario de forma sencilla. Una vez registrado el usuario contará con varios campos rellenos, los cuales serán utilizados por el grupo de visualización para mostrar los datos de acuerdo a unos filtros (Ej: Votaciones en función de la edad)
 
@@ -26,11 +26,18 @@ El proyecto realizado cuenta con licencia licencia copyleft (GPLv3) ya que se pr
 
 ### Planificación del proyecto
 Los miembros del grupo son que se encargaran del subsistema de autentificacón dentro del proyecto Decide-Ío son:
-* Lora Navarro, Mnauel
-Para el reparto de tareas se ha visto en grupo todas aquellas funcionalidades que puedan ser interesantes incluir, y en base a estas se han hecho un reparto. Este reparto se puede ver tanto en el [diario de trabajo](https://github.com/mansancab3/decide-io-auth/wiki/Diario-de-trabajo) como en el siguiente Trello:
-https://trello.com/b/Jn8ZoPsF/decideio-auth
+* Cabezas Santos, Manuel
+* Lora Navarro, Manuel
+* Romero López, Alejandro
+* Ruiz Pazos, Juan Miguel
+* Trigueros Rodríguez, Sergio
 
+En un primer reparto se decide que Manuel Lora se ocupe de introducir los formularios de autenticación.
+Manuel Santos, Alejandro Romero y Sergio Trigueros se ocupen de agregar redes sociales para loguearse en el sistema, los cuales serán agregados como nuevos usuarios al mismo, Juan Miguel Ruiz se encargará del CSS y dar un aspecto visual al sistema y por último Alejandro Romero y Juan Miguel se encargarán del despliegue en Heroku. 
 
+Para ver el trabajo mas detallado de cada uno de los miembros del equipo se puede observar en el siguiente enlace de   [diario de trabajo](https://github.com/mansancab3/decide-io-auth/wiki/Diario-de-trabajo), además se puede ver en el enlace de Trello: https://trello.com/b/Jn8ZoPsF/decideio-auth
+
+En la asignatura se exponen 4 fechas de entrega a las que llamaremos Misletone 1, Misletone 2, Misletone 3 y Misletone 4. 
 
 ### Entorno de desarrollo
 Para el desarrollo de la aplicación se ha utilizado [Visual studio code](https://code.visualstudio.com/) en su version 1.30 usando para ello sistema operativo Linux, ya sea de forma nativa o en maquina virtual.
@@ -45,15 +52,15 @@ Cada uno de los miembros de los diferentes subgrupos desarrollaran su código, c
 Los commits anteriormente mencionados deben tener la siguiente [forma](https://github.com/mansancab3/decide-io-auth/blob/master/.commit_template)
 
 ### Gestión de la construcción e integración continua
-Cada vez que se haga un commint a la rama master, el sistema de construcción e integracción continua construirá el proyecto en remoto y realizará los tests a cada uno de los módulos que constituyen el proyecto. Unicamente se subira el codigo si este se puede construir y pasa los test. El sistema de construcción e integración continua será [Travis](https://travis-ci.com/), para la configuración del mismo se ha utilizado este [manual](https://1984.lsi.us.es/wiki-egc/index.php/Travis_CI_para_integraci%C3%B3n_continua)
+Cada vez que se haga un commint a la rama máster, el sistema de construcción e integracción continua construirá el proyecto en remoto y realizará los tests a cada uno de los módulos que constituyen el proyecto. Únicamente se subirá el código si este se puede construir y pasa los test. El sistema de construcción e integración continua será [Travis](https://travis-ci.com/), para la configuración del mismo se ha utilizado este [manual](https://1984.lsi.us.es/wiki-egc/index.php/Travis_CI_para_integraci%C3%B3n_continua)
 
 
-### Gestión de liberaciones, despliegue y entregas
-Hemos acordado entre todos los miembros del equipo de autenticación de decide-io que la liberación de los proyetos , coincidiendo con la fecha límite del proyecto establecida por el profesorado
+###  Gestión de liberaciones, despliegue y entregas
+Hemos acordado entre todos los miembros del equipo de autenticación de decide-io que la liberación de los proyectos , coincidiendo con la fecha límite del proyecto establecida por el profesorado
 
 * Proceso definido para las liberaciones:
   Hemos acordado entre todos los miembros del equipo de autenticación de decide-io que la liberación de los 
-  proyetos , coincidiendo con la fecha límite del proyecto establecida por el profesorado.
+  proyectos , coincidiendo con la fecha límite del proyecto establecida por el profesorado.
 
 * Proceso definido para el despliegue:
   Para este proceso utilizaremos la herramienta Heroku.
@@ -65,6 +72,17 @@ Hemos acordado entre todos los miembros del equipo de autenticación de decide-i
   El nombre del proyecto es decide-io-auth-M3, siendo M3 el número de milestone.
 
 ### Mapa de herramientas
+
+Las herramientas utilizadas usadas para  la gestión, pruebas y despliegue han sido la gestión de la configuración han sido Visual Studio, GitHub, Travis CI, y Heroku.
+
+* **Visual Studio Code** será el entorno de desarrollo sobre el que trabajará nuestro equipo.
+
+* **GitHub**,  es un repositorio donde se alojan proyectos utilizando el sistema de control de versiones Git. Se utiliza principalmente para la creación de código fuente de programas de computadora. En nuestro equipo será utilizado para la gestión de código y control de versiones del mismo
+
+* **Travis CI** es un servicio de integración continua distribuido y alojado que se utiliza para crear y probar proyectos de software alojados en GitHub. En nuestro equipo se ha utilizado esta herramienta para ejecutar los test de prueba desarrollados, de manera que cada vez que se hace un  commit a GitHub, automaticamente Travis CI ejecuta los test comprobando su funcionalismo.
+
+* **Heroku **es una plataforma como servicio de computación en la Nube que soporta distintos lenguajes de programación. En nuestro equipo, esta herramienta será utilizada para desplegar el proyecto, de manera automática cuando se ejecuten los test en Travis CI y estos funciones correctamente la aplicación será desplegada en la nube.
+
 
 ### Ejercicio de propuesta de cambio
 
