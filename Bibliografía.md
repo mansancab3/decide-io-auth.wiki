@@ -32,7 +32,4 @@ http://programandonet.com/questions/62861/enviar-confirmacion-por-correo-electro
 
 https://simpleisbetterthancomplex.com/tips/2016/08/04/django-tip-9-password-change-form.html
 
-
-
-
-
+https://www.w3schools.com
